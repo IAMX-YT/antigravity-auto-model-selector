@@ -1,0 +1,39 @@
+{
+  "name": "auto-model-router",
+  "version": "1.0.0",
+  "description": "Automatic Antigravity IDE model selector skill with CDP background switching, prompt handoff, and an Auto-Route toggle.",
+  "author": {
+    "name": "IAMX-YT",
+    "url": "https://github.com/IAMX-YT"
+  },
+  "homepage": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "repository": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "license": "Apache-2.0",
+  "keywords": [
+    "antigravity",
+    "auto-model-selector",
+    "auto-model-router",
+    "codex-skill",
+    "ai-skill",
+    "cdp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Auto Model Router",
+    "shortDescription": "Automatically routes Antigravity chat tasks to the best model.",
+    "longDescription": "Adds an Antigravity skill that selects the best model for each request and uses a CDP script to switch models in the background, preserve prompt handoff, and respect an Auto-Route UI toggle.",
+    "developerName": "IAMX-YT",
+    "category": "Productivity",
+    "capabilities": [
+      "Automation",
+      "Developer Tools"
+    ],
+    "websiteURL": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+    "defaultPrompt": [
+      "Install Antigravity Auto Model Selector.",
+      "Enable automatic model routing.",
+      "Switch this task to the best model."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

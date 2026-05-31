@@ -1,0 +1,23 @@
+{
+  "name": "auto-model-router",
+  "version": "1.0.0",
+  "description": "Automatic Antigravity IDE model selector plugin that classifies tasks and switches the active model with CDP.",
+  "author": {
+    "name": "IAMX-YT",
+    "url": "https://github.com/IAMX-YT"
+  },
+  "homepage": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "repository": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "license": "Apache-2.0",
+  "keywords": [
+    "antigravity",
+    "antigravity-ide",
+    "router",
+    "model",
+    "selector",
+    "automation",
+    "auto-model-selector",
+    "auto-model-router"
+  ],
+  "skills": "./skills/"
+}
