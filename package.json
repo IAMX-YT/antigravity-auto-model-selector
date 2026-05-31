@@ -19,7 +19,7 @@
   "scripts": {
     "setup": "node install.js",
     "switch": "node switch-model.js",
-    "check": "node --check install.js && node --check switch-model.js && node --check auto-router-toggle.js && node --check plugin/skills/auto-model-router/scripts/switch-model.js"
+    "check": "node --check install.js && node --check switch-model.js && node --check auto-router-toggle.js && node --check plugin/skills/auto-model-router/scripts/switch-model.js && node --check skills/auto-model-router/scripts/switch-model.js && node --check skills/auto-model-router/scripts/inject-toggle.js"
   },
   "dependencies": {
     "ws": "^8.18.0"

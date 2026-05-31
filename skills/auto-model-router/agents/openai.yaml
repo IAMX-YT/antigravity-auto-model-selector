@@ -1,0 +1,8 @@
+interface:
+  display_name: "Auto Model Router"
+  short_description: "Routes Antigravity tasks to the best model."
+  brand_color: "#2563EB"
+  default_prompt: "Use $auto-model-router to route this Antigravity request to the best model."
+
+policy:
+  allow_implicit_invocation: true

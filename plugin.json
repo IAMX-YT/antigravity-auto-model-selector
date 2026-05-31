@@ -1,0 +1,22 @@
+{
+  "name": "auto-model-router",
+  "version": "1.0.0",
+  "description": "Automatic Antigravity IDE model selector plugin with CDP background switching, prompt handoff, and an Auto-Route UI toggle.",
+  "author": {
+    "name": "IAMX-YT",
+    "url": "https://github.com/IAMX-YT"
+  },
+  "homepage": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "repository": "https://github.com/IAMX-YT/antigravity-auto-model-selector",
+  "license": "Apache-2.0",
+  "keywords": [
+    "antigravity",
+    "antigravity-ide",
+    "auto-model-selector",
+    "auto-model-router",
+    "ai-skill",
+    "codex-skill",
+    "cdp"
+  ],
+  "skills": "./skills/"
+}
